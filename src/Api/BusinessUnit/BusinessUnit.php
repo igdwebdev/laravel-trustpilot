@@ -83,7 +83,7 @@ class BusinessUnit extends Resource
      * @param string $locale
      * @return mixed
      */
-    public function categories(string $country = null, string $locale = null)
+    public function categories(?string $country = null, ?string $locale = null)
     {
         return (new BusinessUnitApi())->categories($this->id, $country, $locale);
     }

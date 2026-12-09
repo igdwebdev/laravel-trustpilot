@@ -40,7 +40,7 @@ class BusinessUnitApi extends ResourceApi
      * @param string $locale
      * @return mixed
      */
-    public function categories(string $businessUnitId, string $country = null, string $locale = null)
+    public function categories(string $businessUnitId, ?string $country = null, ?string $locale = null)
     {
         $response = $this->get('/' . $businessUnitId . '/categories', array_filter([
             'country' => $country,
